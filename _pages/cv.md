@@ -2,6 +2,7 @@
 layout: archive
 title: "CV"
 permalink: /cv/
+redirect_to: https://ggcv-lab.github.io/people/#kyle-gao
 author_profile: true
 redirect_from:
   - /resume

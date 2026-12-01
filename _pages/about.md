@@ -1,5 +1,6 @@
 ---
 permalink: /
+redirect_to: https://ggcv-lab.github.io/
 title: "Kyle Gao - Homepage"
 author_profile: true
 redirect_from: 
